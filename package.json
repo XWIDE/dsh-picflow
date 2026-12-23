@@ -39,7 +39,7 @@
     "install.ps1",
     "assets"
   ],
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/XWIDE/dsh-picflow.git"

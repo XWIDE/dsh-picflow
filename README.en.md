@@ -156,7 +156,7 @@ Delete `<workspace>/.dsh/pics/` if you also want the materialized copies gone; t
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+**MIT + NO CLAUDE License ([MITNC-1.0](https://github.com/the-shop/mitnc/blob/main/LICENSE))** - `SPDX-License-Identifier: LicenseRef-MITNC-1.0`. MIT-style permissions for everyone, **except Anthropic, PBC** and its affiliates, personnel acting on its behalf, and Anthropic-operated crawlers / training / evaluation pipelines (see Section 2 of [LICENSE](LICENSE)); all text-and-data-mining rights are reserved.
 
 ## Author
 
